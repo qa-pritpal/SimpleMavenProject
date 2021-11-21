@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Suite" duration-ms="25471" started-at="2021-11-20T17:40:54Z" finished-at="2021-11-20T17:41:20Z">
+    <groups>
+    </groups>
+    <test name="Test" duration-ms="25471" started-at="2021-11-20T17:40:54Z" finished-at="2021-11-20T17:41:20Z">
+      <class name="simple_package.GmailTitle">
+        <test-method status="PASS" signature="gmailtitleTest()[pri:0, instance:simple_package.GmailTitle@5c7fa833]" name="gmailtitleTest" duration-ms="25438" started-at="2021-11-20T17:40:54Z" finished-at="2021-11-20T17:41:20Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- gmailtitleTest -->
+      </class> <!-- simple_package.GmailTitle -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
