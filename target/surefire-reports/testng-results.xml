@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite name="Suite" duration-ms="17370" started-at="2021-11-20T18:29:33Z" finished-at="2021-11-20T18:29:51Z">
+  <suite started-at="2026-12-02T15:26:11Z" name="Surefire suite" finished-at="2026-12-02T15:26:30Z" duration-ms="19616">
     <groups>
     </groups>
-    <test name="Test" duration-ms="17370" started-at="2021-11-20T18:29:33Z" finished-at="2021-11-20T18:29:51Z">
-      <class name="simple_package.GmailTitle">
-        <test-method status="PASS" signature="gmailtitleTest()[pri:0, instance:simple_package.GmailTitle@19bb089b]" name="gmailtitleTest" duration-ms="17341" started-at="2021-11-20T18:29:33Z" finished-at="2021-11-20T18:29:51Z">
+    <test started-at="2026-12-02T15:26:11Z" name="Surefire test" finished-at="2026-12-02T15:26:30Z" duration-ms="19616">
+      <class name="simple_package.GmailTitleTest">
+        <test-method signature="gmailtitleTest()[pri:0, instance:simple_package.GmailTitleTest@31368b99]" started-at="2026-12-02T15:26:11Z" name="gmailtitleTest" finished-at="2026-12-02T15:26:30Z" duration-ms="19567" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- gmailtitleTest -->
-      </class> <!-- simple_package.GmailTitle -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+      </class> <!-- simple_package.GmailTitleTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
 </testng-results>

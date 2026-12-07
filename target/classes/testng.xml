@@ -3,7 +3,8 @@
 <suite name="Suite">
   <test thread-count="5" name="Test">
     <classes>
-      <class name="simple_package.GmailTitle"/>
+      <class name="simple_package.GmailTitleTest"/>
+      <class name="simple_package.RightClickAndHoverTest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

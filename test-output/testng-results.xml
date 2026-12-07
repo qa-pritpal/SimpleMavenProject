@@ -2,16 +2,16 @@
 <testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
   <reporter-output>
   </reporter-output>
-  <suite name="Suite" duration-ms="25471" started-at="2021-11-20T17:40:54Z" finished-at="2021-11-20T17:41:20Z">
+  <suite name="Default suite" duration-ms="49293" started-at="2026-12-02T12:57:13Z" finished-at="2026-12-02T12:58:03Z">
     <groups>
     </groups>
-    <test name="Test" duration-ms="25471" started-at="2021-11-20T17:40:54Z" finished-at="2021-11-20T17:41:20Z">
-      <class name="simple_package.GmailTitle">
-        <test-method status="PASS" signature="gmailtitleTest()[pri:0, instance:simple_package.GmailTitle@5c7fa833]" name="gmailtitleTest" duration-ms="25438" started-at="2021-11-20T17:40:54Z" finished-at="2021-11-20T17:41:20Z">
+    <test name="Default test" duration-ms="49293" started-at="2026-12-02T12:57:13Z" finished-at="2026-12-02T12:58:03Z">
+      <class name="simple_package.RightClickAndHoverTest">
+        <test-method status="PASS" signature="rightClickHover()[pri:0, instance:simple_package.RightClickAndHoverTest@4fe3c938]" name="rightClickHover" duration-ms="49227" started-at="2026-12-02T12:57:13Z" finished-at="2026-12-02T12:58:03Z">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- gmailtitleTest -->
-      </class> <!-- simple_package.GmailTitle -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+        </test-method> <!-- rightClickHover -->
+      </class> <!-- simple_package.RightClickAndHoverTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
